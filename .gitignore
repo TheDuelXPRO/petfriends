@@ -1,0 +1,4 @@
+# Project exclude paths
+/PetFriends_Almoxarifado/target/
+/PetFriends_Pedidos/target/
+/PetFriends_Transporte/target/
